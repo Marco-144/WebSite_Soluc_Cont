@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFSolucionesc</title>
+
+    <link rel="stylesheet" href="./css/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+
+    <link rel="preconnet" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="nav-bar-logo">
+                <img src="./assets/LogoMF.png" alt="Logo de Moreno Fuentes Soluciones Contables">
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+
+                <div class="nav-menu-extra">
+                    <div class="address-nav">
+                        <p>Blvd. Lopez Mateos Pte. 1305A-A, Moderna, 37328 León, Gto.</p>
+                    </div>
+
+                    <div class="social-nav">
+                        <a href="https://www.facebook.com/share/1Dm7tvyLoM/?mibextid=wwXIfr" aria-label="Facebook" 
+                            target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/mfsolucionescontables?igsh=c3A5a2J1ZTZpeTZy" target="_blank"
+                            aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Correo"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#" aria-label="Telefono"><i class="fa-solid fa-phone"></i></a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="nav-right">
+                <div class="address-nav">
+                    <p>Blvd. Lopez Mateos Pte. 1305A-A, Moderna, 37328 León, Gto.</p>
+                </div>
+
+                <!-- Iconos de redes en navbar -->
+                <div class="social-nav">
+                    <a href="https://www.facebook.com/share/1Dm7tvyLoM/?mibextid=wwXIfr" aria-label="Facebook"
+                        target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/mfsolucionescontables?igsh=c3A5a2J1ZTZpeTZy" target="_blank"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Correo"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="#" aria-label="Telefono"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="mainNav">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="inicio">
+
+        <!-- Carrusel debajo del navbar -->
+        <section class="carousel-section">
+            <div class="carousel" id="carousel">
+
+                <article class="slide active" style="background-image: url('./assets/Carousel1.jpg')">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <p class="slide-text">&ldquo;Contabilidad profesional para empresas que buscan tomar mejores
+                            decisiones&rdquo;</p>
+                    </div>
+                </article>
+
+                <article class="slide" style="background-image: url('./assets/Carousel2.jpeg')">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <p class="slide-text">&ldquo;Declaraciones, cumplimiento y planeación tributaria con seguimiento
+                            cercano&rdquo;</p>
+                    </div>
+                </article>
+
+                <article class="slide" style="background-image: url('./assets/Carousel3.jpeg')">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <p class="slide-text">&ldquo;Tomamos el control de tus obligaciones para que tú te enfoques en
+                            hacer crecer tu negocio&rdquo;</p>
+                    </div>
+                </article>
+
+                <button class="carousel-btn prev" id="prevSlide" aria-label="Slide Anterior">&#8249;</button>
+                <button class="carousel-btn next" id="nextSlide" aria-label="Slide Siguiente">&#8250;</button>
+
+                <div class="dots" id="dots"></div>
+            </div>
+        </section>
+
+
+        <section class="about reveal" id="nosotros">
+
+            <div class="about-wrapper">
+                <div class="about-logo">
+                    <img src="./assets/LogoMFAzul.png" alt="Logo de Moreno Fuentes Soluciones Contables">
+                </div>
+
+                <div class="about-description">
+                    <p>
+                        Ofrecemos servicios <strong>contables, fiscales y financieros</strong> diseñados para ayudar a
+                        empresas, emprendedores y profesionistas a cumplir correctamente con el SAT, optimizar su carga
+                        fiscal y tomar mejores decisiones financieras. Nuestro compromiso es brindar transparencia,
+                        cumplimiento fiscal y acompañamiento profesional en cada etapa del crecimiento de tu negocio.
+                    </p>
+                </div>
+
+                <div class="about-references">
+                    <h3>TRABAJAMOS CON</h3>
+
+                    <ul>
+                        <li>Empresas y PyMEs</li>
+                        <li>Emprendedores</li>
+                        <li>Profesionistas Independientes</li>
+                        <li>Personas físicas con actividad empresarial</li>
+                        <li>Empresas en proceso de crecimiento o formalización</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="services reveal" id="servicios">
+            <div class="service-triggers">
+                <!-- SERVICIO CONTABLE -->
+                <div class="service-item">
+                    <article class="service-trigger" data-target="contablePanel">
+                        <img src="./assets/ServicioContable1.webp" alt="Servicio Contable">
+                        <div class="trigger-label">
+                            <h2>Servicio<br>Contable</h2>
+                            <span class="trigger-arrow">
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </span>
+                        </div>
+                    </article>
+                    <div class="acc-panel" id="contablePanel">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <img src="./assets/IconServicioContable.png" alt="Icono Servicio Contable">
+                                <h3>Servicio contable</h3>
+
+                                <div class="service-card">
+                                    <span>Contabilidad para empresas</span>
+                                    <p>Gestión contable completa para mantener el control financiero de tu negocio.</p>
+                                </div>
+                                <div class="service-card">
+                                    <span>Contabilidad para personas físicas</span>
+                                    <p>Soluciones contables para profesionistas y actividad empresarial.</p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- SERVICIO FISCAL -->
+                <div class="service-item">
+
+                    <article class="service-trigger" data-target="fiscalPanel">
+                        <img src="./assets/ServicioFiscal.jpg" alt="Servicio Fiscal">
+
+                        <div class="trigger-label">
+                            <h2>Servicio<br>Fiscal</h2>
+                            <span class="trigger-arrow">
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </span>
+                        </div>
+                    </article>
+
+                    <div class="acc-panel" id="fiscalPanel">
+                        <div class="service-grid">
+                            <div class="service-column">
+                                <img src="./assets/IconServicioFiscal.png">
+                                <h3>Servicio fiscal</h3>
+
+                                <div class="service-card">
+                                    <span>Declaraciones fiscales</span>
+                                    <p>Presentación de declaraciones ante el SAT de forma correcta y oportuna.</p>
+                                </div>
+                                <div class="service-card">
+                                    <span>Estrategia fiscal</span>
+                                    <p>Planeación fiscal para optimizar el pago de impuestos dentro del marco legal.</p>
+                                </div>
+                                <div class="service-card">
+                                    <span>Constitución de empresas</span>
+                                    <p>Asesoría de creación y formalización de tu empresa.</p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-footer">
+                    <p>Soluciones profesionales para la gestión financiera y fiscal de tu negocio</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-together">
+            <div class="work-hero">
+                <img src="./assets/WorkTogether.png" alt="Trabaja con nosotros">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="work-content">
+                <h2>TRABAJEMOS JUNTOS</h2>
+                <p class="work-text">
+                    Nosotros nos aseguramos de que tu empresa cumpla con todas las obligaciones fiscales
+                    vigentes, también te brindamos información contable que te permita tomar mejores
+                    decisiones empresariales, aplicamos estrategias que permiten reducir la carga fiscal
+                    dentro del marco legal, además más que un proveedor contable, somos un aliado
+                    estratégico para tu negocio.
+                </p>
+
+                <h3>Despacho contable para empresas que buscan crecer</h3>
+
+                <p class="work-text">
+                    Nuestro despacho está enfocado en ofrecer servicios contables confiables,
+                    asesoría fiscal estratégica y acompañamiento profesional para empresas que
+                    buscan operar con seguridad y visión a largo plazo.
+                </p>
+        </section>
+
+
+        <section class="contact" id="contacto">
+            <h2 class="contact-title">AGENDA UNA ASESORÍA</h2>
+            <p class="contact-text">
+                Si buscas un despacho contable profesional que te ayude a optimizar tu estructura fiscal y
+                mantener tu empresa en cumplimiento, estamos listos para ayudarte.
+            </p>
+
+            <h3 class="contact-subtitle">Regístrate</h3>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre(s)" required />
+                </div>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Apellidos" required />
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Teléfono" />
+                </div>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Correo electrónico" required />
+                </div>
+            </form>
+
+            <div class="form-submit">
+                <button type="button" id="openModal" class="btn-register">
+                    Registrarse
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="privacyModal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">AVISO DE PRIVACIDAD</h2>
+            <p class="modal-text">
+                Los datos personales que recabamos serán utilizados para brindar información sobre nuestros
+                servicios, dar seguimiento a solicitudes y mejorar la experiencia en nuestro sitio web.
+                Usted puede ejercer sus derechos de acceso, rectificación, cancelación u oposición enviando
+                una solicitud al correo
+                <span class="modal-email">contacto@mf.solucionesc.com</span>
+            </p>
+            <p class="modal-terms">Términos y condiciones</p>
+            <div class="modal-buttons">
+                <button id="acceptPrivacy" class="btn-accept">
+                    SÍ ACEPTO
+                </button>
+
+                <button id="declinePrivacy" class="btn-decline">
+                    NO ACEPTO
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+
+        <div class="footer-content">
+            <img src="./assets/LogoMF.png" alt="Moreno Fuentes" class="footer-logo">
+        </div>
+
+        <a href="https://wa.me/4771328904" class="whatsapp-float" target="_blank">
+            <img src="./assets/WhatsIcon.png" alt="WhatsApp">
+        </a>
+
+    </footer>
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
