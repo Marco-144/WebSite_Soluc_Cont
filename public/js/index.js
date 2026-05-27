@@ -105,6 +105,23 @@ document.querySelectorAll(".service-trigger").forEach(trigger => {
 
 })
 
+// ── Select Área de interés (desde service-card spans) ─
+const areaInteresSelect = document.getElementById('areaInteres');
+if (areaInteresSelect) {
+    const services = Array.from(document.querySelectorAll('.service-card span'))
+        .map(span => span.textContent.trim())
+        .filter(Boolean);
+
+    const uniqueServices = [...new Set(services)];
+
+    uniqueServices.forEach(service => {
+        const option = document.createElement('option');
+        option.value = service;
+        option.textContent = service;
+        areaInteresSelect.appendChild(option);
+    });
+}
+
 // Boton registro
 openBtn.onclick = () => {
     modal.classList.add("show");
